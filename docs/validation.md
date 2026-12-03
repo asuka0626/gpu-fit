@@ -6,7 +6,9 @@ Nine automated tests pass (`node --test tools/model.test.mjs`). They cover exact
 
 The revised inputs were checked by clearing the field and typing `549.99` one character at a time, then pressing Enter. The quote field accepted `459.95`, updated the scenario and restored the sampled price. Actual mouse movement over a point displayed its full GPU name, item price and FPS. The optional name list displayed the plotted candidates, and the brand menu and candidate table contained no Intel option. Current scope: 13 NVIDIA/AMD models, 12 priced models, 13 observed offers.
 
-The canonical Data app build passes its authored-content and runtime boundary verification. No shared runtime files were modified.
+The canonical Data app build passes its runtime boundary verification. The public-viewer revision explicitly requested by the user changes only `src/App.jsx`, `src/DataAppShell.jsx` and `src/components/DataAppChrome.jsx`, with scoped authorization recorded by the provided verifier. The source build removes editing, Ask ChatGPT and Publish controls from the header and overflow menus, while retaining analytical interactions and source inspection.
+
+The revised source build was checked in the browser: all three button counts are zero, the mobile overflow menu has no corresponding entries, benchmark chart marks load, budget changes still recalculate, and a $450 user quote updates the scenario and can be restored. The comparison charts also load successfully.
 
 ## Dashboard browser checks
 

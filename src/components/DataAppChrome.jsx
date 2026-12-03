@@ -519,18 +519,6 @@ function DataAppOverflowMenu({
       contentClassName="dashboard-header-action-menu"
       trigger={<HeaderOverflowButton ref={triggerRef} />}
     >
-      <Dropdown.Group className="dashboard-mobile-menu-group">
-        <Dropdown.Label className="menu-group-label">Actions</Dropdown.Label>
-        <MenuItem icon="chatBubble" className="dashboard-action-menu-item" onSelect={() => {
-          requestAnimationFrame(() => onAsk?.());
-        }}>Ask ChatGPT</MenuItem>
-        {canEdit && <MenuItem icon="edit" className="dashboard-action-menu-item" onSelect={onEdit}>
-          Edit text and layout
-        </MenuItem>}
-        {!published && <MenuItem icon="globe" className="dashboard-action-menu-item"
-          disabled={publishDisabled} onSelect={onPublish}>Publish</MenuItem>}
-        <Dropdown.Separator className="menu-separator" />
-      </Dropdown.Group>
       {hasRefresh && <Dropdown.Group className="dashboard-mobile-menu-group">
         <Dropdown.Label className="menu-group-label">{refreshError ? refreshFailureMessage(refreshError) : "Refresh"}</Dropdown.Label>
         {refreshError?.status === "reauthentication_required" && <MenuItem icon="link" onSelect={reconnectData}>Connect data</MenuItem>}
@@ -579,9 +567,6 @@ function DataAppOverflowMenu({
       <select ref={nativeSelect} aria-label="More" onChange={nativeAction}
         onKeyDown={event => { if (event.key === "Escape") event.stopPropagation(); }}>
         <optgroup label="Actions">
-          <option value="ask" aria-label="Ask ChatGPT">Ask ChatGPT</option>
-          {canEdit && <option value="edit">Edit text and layout</option>}
-          {!published && <option value="publish" aria-label="Publish" disabled={publishDisabled}>Publish</option>}
           {canEdit && <option value="theme">Switch theme</option>}
           {published && <option value="copy-link">Copy link</option>}
           {published && onOpenHandoffSettings && <option value="handoff-settings">Open in ChatGPT settings</option>}
@@ -952,31 +937,7 @@ export function DataAppTopbar({
             published={published}
             surface={surface}
           />
-          {canEdit && <span className="history-tooltip-trigger" data-delayed-tooltip>
-            <button type="button" className="dashboard-header-action-button dashboard-header-edit-button"
-              aria-describedby={editTooltipId} aria-label="Edit text and layout" disabled={editingBlocked || saveStatus === "saving"} onClick={() => onModeChange?.("edit")}>
-              <Icon name="edit" size={18} />
-            </button>
-            <Tooltip id={editTooltipId} className="topbar-mode-tooltip">{editingBlocked ? `Available when this ${noun} is ready.` : "Edit text and layout"}</Tooltip>
-          </span>}
           </>}
-          <span className="history-tooltip-trigger" data-delayed-tooltip>
-          <HeaderActionButton
-            disabled={mode === "edit" ? saving : build.active}
-            data-mode-action="secondary"
-            aria-describedby={mode !== "edit" && build.active ? askTooltipId : undefined}
-            ref={askButtonRef}
-            label={mode === "edit" ? "Cancel" : "Ask ChatGPT"}
-            icon={mode === "edit" ? null : "chatBubble"}
-            compactLabel={mode === "edit" ? "Cancel" : "Ask"}
-            className="dashboard-ask-button"
-            onClick={mode === "edit" ? onCancel : () => openAskComposer()}
-          />
-          {build.active && <Tooltip id={askTooltipId} className="topbar-mode-tooltip">Available when this {noun} is ready.</Tooltip>}
-          </span>
-          {(!published || mode === "edit") && <DataAppPublishButton published={published} getActionHref={getActionHref} surface={surface}
-            editing={mode === "edit"} onSave={onSave} disabled={mode === "edit" ? saving || editingBlocked : build.publishBlocked}
-            open={publishOpen} onOpenChange={setPublishOpen} />}
 
         </div>
         </div>

@@ -41,7 +41,7 @@ cd gpu-fit-site
 python -m http.server 4173
 ```
 
-Open `http://localhost:4173`. To rebuild authored content, use the installed Codex Data plugin and bundled Node runtime as described in `AGENTS.md`; ordinary builds do not require npm installation. Serve the entire generated `dist` folder, including its content-addressed JSON sidecar. The repository does not provide an automatic retail price refresh.
+Open `http://localhost:4173`. The public viewer intentionally omits editing, Ask ChatGPT and Publish controls. These user-requested shell changes require the source build path: install the locked dependencies with `npm ci --ignore-scripts`, then run the installed Data plugin's `data-app.mjs build --project-dir <project> --source` with the bundled Codex Node runtime described in `AGENTS.md`. Do not use the prebuilt build path, which would restore the standard authoring toolbar. The resulting `dist/index.html` includes the reviewed dataset. The repository does not provide an automatic retail price refresh.
 
 ## Evidence and interpretation
 

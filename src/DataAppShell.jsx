@@ -1130,7 +1130,7 @@ export function DataAppShell({
       <DataAppBlockLayoutContext.Provider value={blockLayoutContext}>
         <DashboardAskProvider
           canEdit={ownerCanEdit}
-          enabled={canUseDashboardAsk({ canEdit: ownerCanEdit, mode })}
+          enabled={ownerCanEdit && canUseDashboardAsk({ canEdit: ownerCanEdit, mode })}
           explorationEnabled={mode === "view"}
           dashboardTitle={appTitle}
           onStatus={setActionStatus}
