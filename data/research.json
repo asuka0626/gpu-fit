@@ -1,0 +1,718 @@
+{
+  "schemaVersion": "1.0",
+  "observedAt": "2026-12-03",
+  "market": "United States",
+  "currency": "USD",
+  "gpus": [
+    {
+      "id": "rtx-5050",
+      "name": "RTX 5050",
+      "brand": "NVIDIA",
+      "vram": 8,
+      "raster": {
+        "1080p": 69.3,
+        "1440p": 45.2,
+        "4k": 17.0
+      },
+      "rt": {
+        "1080p": 31.2,
+        "1440p": 18.7,
+        "4k": 6.2
+      },
+      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "benchmarkSourceId": "toms-hierarchy-2026",
+      "vramSource": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "vramVerified": true,
+      "priceStatus": "verified_offer"
+    },
+    {
+      "id": "rtx-5060",
+      "name": "RTX 5060",
+      "brand": "NVIDIA",
+      "vram": 8,
+      "raster": {
+        "1080p": 88.5,
+        "1440p": 59.8,
+        "4k": 21.8
+      },
+      "rt": {
+        "1080p": 40.9,
+        "1440p": 24.6,
+        "4k": 6.8
+      },
+      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "benchmarkSourceId": "toms-hierarchy-2026",
+      "vramSource": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "vramVerified": true,
+      "priceStatus": "verified_offer"
+    },
+    {
+      "id": "rtx-5060-ti-8",
+      "name": "RTX 5060 Ti 8GB",
+      "brand": "NVIDIA",
+      "vram": 8,
+      "raster": {
+        "1080p": 100.4,
+        "1440p": 68.6,
+        "4k": 28.1
+      },
+      "rt": {
+        "1080p": 46.0,
+        "1440p": 26.6,
+        "4k": 7.2
+      },
+      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "benchmarkSourceId": "toms-hierarchy-2026",
+      "vramSource": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "vramVerified": true,
+      "priceStatus": "verified_offer"
+    },
+    {
+      "id": "rtx-5060-ti-16",
+      "name": "RTX 5060 Ti 16GB",
+      "brand": "NVIDIA",
+      "vram": 16,
+      "raster": {
+        "1080p": 105.2,
+        "1440p": 73.4,
+        "4k": 40.2
+      },
+      "rt": {
+        "1080p": 56.2,
+        "1440p": 38.9,
+        "4k": 20.6
+      },
+      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "benchmarkSourceId": "toms-hierarchy-2026",
+      "vramSource": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "vramVerified": true,
+      "priceStatus": "verified_offer"
+    },
+    {
+      "id": "rtx-5070",
+      "name": "RTX 5070",
+      "brand": "NVIDIA",
+      "vram": 12,
+      "raster": {
+        "1080p": 132.6,
+        "1440p": 96.4,
+        "4k": 54.3
+      },
+      "rt": {
+        "1080p": 74.1,
+        "1440p": 51.5,
+        "4k": 22.7
+      },
+      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "benchmarkSourceId": "toms-hierarchy-2026",
+      "vramSource": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "vramVerified": true,
+      "priceStatus": "verified_offer"
+    },
+    {
+      "id": "rtx-5070-ti",
+      "name": "RTX 5070 Ti",
+      "brand": "NVIDIA",
+      "vram": 16,
+      "raster": {
+        "1080p": 155.4,
+        "1440p": 116.8,
+        "4k": 68.6
+      },
+      "rt": {
+        "1080p": 90.4,
+        "1440p": 66.2,
+        "4k": 36.7
+      },
+      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "benchmarkSourceId": "toms-hierarchy-2026",
+      "vramSource": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "vramVerified": true,
+      "priceStatus": "verified_offer"
+    },
+    {
+      "id": "rtx-5080",
+      "name": "RTX 5080",
+      "brand": "NVIDIA",
+      "vram": 16,
+      "raster": {
+        "1080p": 166.9,
+        "1440p": 128.3,
+        "4k": 77.4
+      },
+      "rt": {
+        "1080p": 98.3,
+        "1440p": 74.0,
+        "4k": 42.1
+      },
+      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "benchmarkSourceId": "toms-hierarchy-2026",
+      "vramSource": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "vramVerified": true,
+      "priceStatus": "verified_offer"
+    },
+    {
+      "id": "rtx-5090",
+      "name": "RTX 5090",
+      "brand": "NVIDIA",
+      "vram": 32,
+      "raster": {
+        "1080p": 203.8,
+        "1440p": 167.3,
+        "4k": 110.8
+      },
+      "rt": {
+        "1080p": 125.7,
+        "1440p": 100.8,
+        "4k": 64.1
+      },
+      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "benchmarkSourceId": "toms-hierarchy-2026",
+      "vramSource": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "vramVerified": true,
+      "priceStatus": "verified_offer"
+    },
+    {
+      "id": "rx-9060-xt-8",
+      "name": "RX 9060 XT 8GB",
+      "brand": "AMD",
+      "vram": 8,
+      "raster": {
+        "1080p": 93.2,
+        "1440p": 62.5,
+        "4k": 29.7
+      },
+      "rt": {
+        "1080p": 33.0,
+        "1440p": 20.2,
+        "4k": 7.3
+      },
+      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "benchmarkSourceId": "toms-hierarchy-2026",
+      "vramSource": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt-8gb.html",
+      "vramVerified": true,
+      "priceStatus": "verified_offer"
+    },
+    {
+      "id": "rx-9060-xt-16",
+      "name": "RX 9060 XT 16GB",
+      "brand": "AMD",
+      "vram": 16,
+      "raster": {
+        "1080p": 98.3,
+        "1440p": 67.3,
+        "4k": 35.2
+      },
+      "rt": {
+        "1080p": 45.3,
+        "1440p": 31.0,
+        "4k": 14.9
+      },
+      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "benchmarkSourceId": "toms-hierarchy-2026",
+      "vramSource": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt.html",
+      "vramVerified": true,
+      "priceStatus": "verified_offer"
+    },
+    {
+      "id": "rx-9070-gre",
+      "name": "RX 9070 GRE",
+      "brand": "AMD",
+      "vram": 12,
+      "raster": {
+        "1080p": 120.6,
+        "1440p": 86.6,
+        "4k": 46.3
+      },
+      "rt": {
+        "1080p": 58.4,
+        "1440p": 37.3,
+        "4k": 15.5
+      },
+      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "benchmarkSourceId": "toms-hierarchy-2026",
+      "vramSource": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070-gre.html",
+      "vramVerified": true,
+      "priceStatus": "verified_offer"
+    },
+    {
+      "id": "rx-9070",
+      "name": "RX 9070",
+      "brand": "AMD",
+      "vram": 16,
+      "raster": {
+        "1080p": 140.9,
+        "1440p": 104.0,
+        "4k": 57.7
+      },
+      "rt": {
+        "1080p": 67.6,
+        "1440p": 47.6,
+        "4k": 25.8
+      },
+      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "benchmarkSourceId": "toms-hierarchy-2026",
+      "vramSource": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html",
+      "vramVerified": true,
+      "priceStatus": "no_eligible_offer_verified"
+    },
+    {
+      "id": "rx-9070-xt",
+      "name": "RX 9070 XT",
+      "brand": "AMD",
+      "vram": 16,
+      "raster": {
+        "1080p": 156.6,
+        "1440p": 116.5,
+        "4k": 65.8
+      },
+      "rt": {
+        "1080p": 77.8,
+        "1440p": 55.5,
+        "4k": 30.1
+      },
+      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "benchmarkSourceId": "toms-hierarchy-2026",
+      "vramSource": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html",
+      "vramVerified": true,
+      "priceStatus": "verified_offer"
+    },
+    {
+      "id": "arc-b570",
+      "name": "Intel Arc B570",
+      "brand": "Intel",
+      "vram": 10,
+      "raster": {
+        "1080p": 63.5,
+        "1440p": 44.3,
+        "4k": 19.6
+      },
+      "rt": {
+        "1080p": 19.8,
+        "1440p": 13.1,
+        "4k": 3.3
+      },
+      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "benchmarkSourceId": "toms-hierarchy-2026",
+      "vramSource": "https://www.intel.com/content/www/us/en/products/sku/241676/intel-arc-b570-graphics/specifications.html",
+      "vramVerified": true,
+      "priceStatus": "no_eligible_offer_verified"
+    },
+    {
+      "id": "arc-b580",
+      "name": "Intel Arc B580",
+      "brand": "Intel",
+      "vram": 12,
+      "raster": {
+        "1080p": 71.5,
+        "1440p": 50.7,
+        "4k": 27.6
+      },
+      "rt": {
+        "1080p": 34.9,
+        "1440p": 23.1,
+        "4k": 3.8
+      },
+      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "benchmarkSourceId": "toms-hierarchy-2026",
+      "vramSource": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "vramVerified": true,
+      "priceStatus": "no_eligible_offer_verified"
+    }
+  ],
+  "offers": [
+    {
+      "id": "rtx-5050-bb-direct",
+      "gpuId": "rtx-5050",
+      "product": "ASUS Dual GeForce RTX 5050 OC Edition 8GB (DUAL-RTX5050-O8G)",
+      "retailer": "Best Buy",
+      "seller": "Best Buy",
+      "price": 419.99,
+      "url": "https://www.bestbuy.com/product/asus-dual-nvidia-geforce-rtx-5050-oc-edition-8gb-gddr6-pci-express-5-0-graphics-card-black/JJGHGPPPHJ",
+      "condition": "new",
+      "availability": "Add to cart displayed; Roseville pickup not in stock, shown ready Dec 4; free shipping displayed with Dec 2 date",
+      "observedAt": "2026-12-03",
+      "region": "United States; Best Buy default Roseville area / ZIP 55423",
+      "shipping": 0,
+      "eligible": true,
+      "inventoryVerified": false,
+      "priceBasis": "Item price in USD, excluding sales tax and shipping",
+      "verification": "Main price rendered $419,99; financing principal explicitly $419.99 confirms USD419.99. Shipping date predates access, so delivery timing is stale and must be rechecked.",
+      "sourceFreshness": "Product page retrieved via web tool on 2026-12-03; tool reports crawled today. No independent live checkout verification."
+    },
+    {
+      "id": "rx-9060-xt-8-ne-direct",
+      "gpuId": "rx-9060-xt-8",
+      "product": "Gigabyte Gaming Radeon RX 9060 XT 8GB (GV-R9060XTGAMING OC-8GD)",
+      "retailer": "Newegg",
+      "seller": "Newegg",
+      "price": 499.99,
+      "url": "https://www.newegg.com/gigabyte-gv-r9060xtgaming-oc-8gd-radeon-rx-9060-xt-8gb-graphics-card-triple-fans/p/N82E16814932807",
+      "condition": "new",
+      "availability": "Add to cart displayed",
+      "observedAt": "2026-12-03",
+      "region": "United States; address not set; no verified ZIP-specific availability",
+      "shipping": null,
+      "eligible": true,
+      "inventoryVerified": false,
+      "priceBasis": "Item price in USD, excluding sales tax and shipping",
+      "verification": "Direct product page main offer, seller and purchase control inspected; checkout and delivery not tested.",
+      "sourceFreshness": "Product page retrieved via web tool on 2026-12-03; tool reports crawled today. No independent live checkout verification."
+    },
+    {
+      "id": "rtx-5090-ne-direct",
+      "gpuId": "rtx-5090",
+      "product": "MSI GeForce RTX 5090 32G Gaming Trio OC",
+      "retailer": "Newegg",
+      "seller": "Newegg",
+      "price": 6899.99,
+      "url": "https://www.newegg.com/msi-rtx-5090-32g-gaming-trio-oc-geforce-rtx-5090-32gb-graphics-card/p/N82E16814137919",
+      "condition": "new",
+      "availability": "Add to cart displayed",
+      "observedAt": "2026-12-03",
+      "region": "United States; address not set; no verified ZIP-specific availability",
+      "shipping": null,
+      "eligible": true,
+      "inventoryVerified": false,
+      "priceBasis": "Item price in USD, excluding sales tax and shipping",
+      "verification": "Direct product page main offer, seller and purchase control inspected; checkout and delivery not tested.",
+      "sourceFreshness": "Product page retrieved via web tool on 2026-12-03; tool reports crawled today. No independent live checkout verification."
+    },
+    {
+      "id": "rtx-5060-ti-8-ne-direct",
+      "gpuId": "rtx-5060-ti-8",
+      "product": "Gigabyte Windforce RTX 5060 Ti 8GB (GV-N506TWF2OC-8GD)",
+      "retailer": "Newegg",
+      "seller": "Newegg",
+      "price": 529.99,
+      "url": "https://www.newegg.com/gigabyte-windforce-gv-n506twf2oc-8gd-geforce-rtx-5060-ti-8gb-graphics-card-double-fans/p/N82E16814932796",
+      "condition": "new",
+      "availability": "Add to cart displayed",
+      "observedAt": "2026-12-03",
+      "region": "United States; address not set; no verified ZIP-specific availability",
+      "shipping": null,
+      "eligible": true,
+      "inventoryVerified": false,
+      "priceBasis": "Item price in USD, excluding sales tax and shipping",
+      "verification": "Direct product page main offer, seller and purchase control inspected; checkout and delivery not tested.",
+      "sourceFreshness": "Product page retrieved via web tool on 2026-12-03; tool reports crawled today. No independent live checkout verification."
+    },
+    {
+      "id": "rtx-5060-ti-16-ne-direct",
+      "gpuId": "rtx-5060-ti-16",
+      "product": "Gigabyte Windforce RTX 5060 Ti 16GB (GV-N506TWF2OC-16GD)",
+      "retailer": "Newegg",
+      "seller": "Newegg",
+      "price": 789.99,
+      "url": "https://www.newegg.com/gigabyte-windforce-gv-n506twf2oc-16gd-geforce-rtx-5060-ti-16gb-graphics-card-double-fans/p/N82E16814932790",
+      "condition": "new",
+      "availability": "Add to cart displayed",
+      "observedAt": "2026-12-03",
+      "region": "United States; address not set; no verified ZIP-specific availability",
+      "shipping": null,
+      "eligible": true,
+      "inventoryVerified": false,
+      "priceBasis": "Item price in USD, excluding sales tax and shipping",
+      "verification": "Direct product page main offer, seller and purchase control inspected; checkout and delivery not tested.",
+      "sourceFreshness": "Product page retrieved via web tool on 2026-12-03; tool reports crawled today. No independent live checkout verification."
+    },
+    {
+      "id": "rtx-5070-ti-ne-direct",
+      "gpuId": "rtx-5070-ti",
+      "product": "Gigabyte Eagle RTX 5070 Ti 16GB (GV-N507TEAGLE OC-16GD)",
+      "retailer": "Newegg",
+      "seller": "Newegg",
+      "price": 1469.99,
+      "url": "https://www.newegg.com/gigabyte-gv-n507teagle-oc-16gd-geforce-rtx-5070-ti-16gb-graphics-card-triple-fans/p/N82E16814932770",
+      "condition": "new",
+      "availability": "Add to cart displayed",
+      "observedAt": "2026-12-03",
+      "region": "United States; address not set; no verified ZIP-specific availability",
+      "shipping": null,
+      "eligible": true,
+      "inventoryVerified": false,
+      "priceBasis": "Item price in USD, excluding sales tax and shipping",
+      "verification": "Direct product page main offer, seller and purchase control inspected; checkout and delivery not tested.",
+      "sourceFreshness": "Product page retrieved via web tool on 2026-12-03; tool reports crawled today. No independent live checkout verification."
+    },
+    {
+      "id": "rtx-5060-bb-direct",
+      "gpuId": "rtx-5060",
+      "product": "PNY GeForce RTX 5060 Overclocked 8GB Dual Fan (VCG50608DFXPB1-O)",
+      "retailer": "Best Buy",
+      "seller": "Best Buy",
+      "price": 449.99,
+      "url": "https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5060-overclocked-8gb-gddr7-pci-express-5-0-graphics-card-with-dual-fan-black/JXF2C4R7LJ/sku/6630575",
+      "condition": "new",
+      "availability": "Add to cart displayed",
+      "observedAt": "2026-12-03",
+      "region": "United States; address not set; no verified ZIP-specific availability",
+      "shipping": null,
+      "eligible": true,
+      "inventoryVerified": false,
+      "priceBasis": "Item price in USD, excluding sales tax and shipping",
+      "verification": "Direct product page main offer, seller and purchase control inspected; checkout and delivery not tested.",
+      "sourceFreshness": "Product page retrieved via web tool on 2026-12-03; tool reports crawled today. No independent live checkout verification."
+    },
+    {
+      "id": "rx-9070-xt-bb-direct",
+      "gpuId": "rx-9070-xt",
+      "product": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB",
+      "retailer": "Best Buy",
+      "seller": "Best Buy",
+      "price": 1049.99,
+      "url": "https://www.bestbuy.com/product/gigabyte-radeon-rx-9070-xt-gaming-oc-16g-gddr6-pci-express-5-0-graphics-card-black/J3ZW9X7JCK/sku/6617866",
+      "condition": "new",
+      "availability": "Add to cart displayed",
+      "observedAt": "2026-12-03",
+      "region": "United States; address not set; no verified ZIP-specific availability",
+      "shipping": null,
+      "eligible": true,
+      "inventoryVerified": false,
+      "priceBasis": "Item price in USD, excluding sales tax and shipping",
+      "verification": "Direct product page main offer, seller and purchase control inspected; checkout and delivery not tested.",
+      "sourceFreshness": "Product page retrieved via web tool on 2026-12-03; tool reports crawled today. No independent live checkout verification."
+    },
+    {
+      "id": "rtx-5080-bb-direct",
+      "gpuId": "rtx-5080",
+      "product": "PNY GeForce RTX 5080 Overclocked 16GB Triple Fan",
+      "retailer": "Best Buy",
+      "seller": "Best Buy",
+      "price": 2349.99,
+      "url": "https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5080-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/JXF2C46ZZH/sku/6616903",
+      "condition": "new",
+      "availability": "Add to cart displayed",
+      "observedAt": "2026-12-03",
+      "region": "United States; address not set; no verified ZIP-specific availability",
+      "shipping": null,
+      "eligible": true,
+      "inventoryVerified": false,
+      "priceBasis": "Item price in USD, excluding sales tax and shipping",
+      "verification": "Direct product page main offer, seller and purchase control inspected; checkout and delivery not tested.",
+      "sourceFreshness": "Product page retrieved via web tool on 2026-12-03; tool reports crawled today. No independent live checkout verification."
+    },
+    {
+      "id": "rx-9060-xt-16-bb-direct",
+      "gpuId": "rx-9060-xt-16",
+      "product": "XFX Swift Radeon RX 9060 XT 16GB (RX-96TSW16BR)",
+      "retailer": "Best Buy",
+      "seller": "Best Buy",
+      "price": 749.99,
+      "url": "https://www.bestbuy.com/product/xfx-swift-amd-radeon-rx-9060xt-16gb-gddr6-pci-express-5-0-gaming-graphics-card-black/J39HPQ882V/sku/6647991",
+      "condition": "new",
+      "availability": "Add to cart displayed",
+      "observedAt": "2026-12-03",
+      "region": "United States; address not set; no verified ZIP-specific availability",
+      "shipping": null,
+      "eligible": true,
+      "inventoryVerified": false,
+      "priceBasis": "Item price in USD, excluding sales tax and shipping",
+      "verification": "Direct product page main offer, seller and purchase control inspected; checkout and delivery not tested.",
+      "sourceFreshness": "Product page retrieved via web tool on 2026-12-03; tool reports crawled today. No independent live checkout verification."
+    },
+    {
+      "id": "rx-9070-gre-ne-direct",
+      "gpuId": "rx-9070-gre",
+      "product": "Sapphire Pulse Radeon RX 9070 GRE 12GB (11354-01-20G)",
+      "retailer": "Newegg",
+      "seller": "Newegg",
+      "price": 779.99,
+      "url": "https://www.newegg.com/sapphire-tech-pulse-radeon-rx-9070-gre-graphics-12gb-graphics-card-double-fans/p/N82E16814202478",
+      "condition": "new",
+      "availability": "Add to cart displayed",
+      "observedAt": "2026-12-03",
+      "region": "United States; address not set; no verified ZIP-specific availability",
+      "shipping": null,
+      "eligible": true,
+      "inventoryVerified": false,
+      "priceBasis": "Item price in USD, excluding sales tax and shipping",
+      "verification": "Direct product page main offer, seller and purchase control inspected; checkout and delivery not tested.",
+      "sourceFreshness": "Product page retrieved via web tool on 2026-12-03; tool reports crawled today. No independent live checkout verification."
+    },
+    {
+      "id": "rx-9070-gre-ne-xfx",
+      "gpuId": "rx-9070-gre",
+      "product": "XFX Swift Radeon RX 9070 GRE 12GB (RX-97GRE29B7)",
+      "retailer": "Newegg",
+      "seller": "XFX Official Store",
+      "price": 749.99,
+      "url": "https://www.newegg.com/xfx-swift-rx-97gre29b7-radeon-rx-9070-gre-12gb-graphics-card-triple-fans/p/N82E16814150921",
+      "condition": "new",
+      "availability": "Add to cart displayed",
+      "observedAt": "2026-12-03",
+      "region": "United States; address not set; no verified ZIP-specific availability",
+      "shipping": null,
+      "eligible": true,
+      "inventoryVerified": false,
+      "priceBasis": "Item price in USD, excluding sales tax and shipping",
+      "verification": "Direct product page main offer, seller and purchase control inspected; checkout and delivery not tested.",
+      "sourceFreshness": "Product page retrieved via web tool on 2026-12-03; tool reports crawled today. No independent live checkout verification."
+    },
+    {
+      "id": "rtx-5070-ne-direct",
+      "gpuId": "rtx-5070",
+      "product": "ZOTAC GeForce RTX 5070 Twin Edge OC 12GB",
+      "retailer": "Newegg",
+      "seller": "Newegg",
+      "price": 899.99,
+      "url": "https://www.newegg.com/zotac-rtx-5070-twin-edge-oc-geforce-rtx-5070-12gb-graphics-card-double-fans/p/N82E16814500642",
+      "condition": "new",
+      "availability": "Add to cart displayed",
+      "observedAt": "2026-12-03",
+      "region": "United States; address not set; no verified ZIP-specific availability",
+      "shipping": null,
+      "eligible": true,
+      "inventoryVerified": false,
+      "priceBasis": "Item price in USD, excluding sales tax and shipping",
+      "verification": "Direct product page main offer, seller and purchase control inspected; checkout and delivery not tested.",
+      "sourceFreshness": "Product page retrieved via web tool on 2026-12-03; tool reports crawled today. No independent live checkout verification."
+    }
+  ],
+  "sources": [
+    {
+      "id": "toms-hierarchy-2026",
+      "title": "GPU Benchmarks Hierarchy 2026",
+      "publisher": "Tom’s Hardware",
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "accessedAt": "2026-12-03",
+      "method": "2026 current-page suite; Ryzen 7 9800X3D testbed; native resolution, no upscaling or frame generation; raster geometric mean across 11 games. Table labels Ultra; methodology says a mix of High and Ultra per title. RT is a separate game suite; do not compute an on/off penalty by dividing suite means."
+    },
+    {
+      "id": "vram-rtx-5050",
+      "title": "NVIDIA official GPU memory specifications",
+      "publisher": "NVIDIA",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "accessedAt": "2026-12-03",
+      "method": "Inspected the memory capacity field on the official model/compare page."
+    },
+    {
+      "id": "vram-rx-9060-xt-8",
+      "title": "AMD official GPU memory specifications",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt-8gb.html",
+      "accessedAt": "2026-12-03",
+      "method": "Inspected the memory capacity field on the official model/compare page."
+    },
+    {
+      "id": "vram-rx-9060-xt-16",
+      "title": "AMD official GPU memory specifications",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt.html",
+      "accessedAt": "2026-12-03",
+      "method": "Inspected the memory capacity field on the official model/compare page."
+    },
+    {
+      "id": "vram-rx-9070-gre",
+      "title": "AMD official GPU memory specifications",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070-gre.html",
+      "accessedAt": "2026-12-03",
+      "method": "Inspected the memory capacity field on the official model/compare page."
+    },
+    {
+      "id": "vram-rx-9070",
+      "title": "AMD official GPU memory specifications",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html",
+      "accessedAt": "2026-12-03",
+      "method": "Inspected the memory capacity field on the official model/compare page."
+    },
+    {
+      "id": "vram-rx-9070-xt",
+      "title": "AMD official GPU memory specifications",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html",
+      "accessedAt": "2026-12-03",
+      "method": "Inspected the memory capacity field on the official model/compare page."
+    },
+    {
+      "id": "vram-arc-b570",
+      "title": "Intel official GPU memory specifications",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241676/intel-arc-b570-graphics/specifications.html",
+      "accessedAt": "2026-12-03",
+      "method": "Inspected the memory capacity field on the official model/compare page."
+    },
+    {
+      "id": "vram-arc-b580",
+      "title": "Intel official GPU memory specifications",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "accessedAt": "2026-12-03",
+      "method": "Inspected the memory capacity field on the official model/compare page."
+    }
+  ],
+  "limitations": [
+    "A benchmark suite average is not a guarantee for each game or the buyer’s CPU/configuration.",
+    "Raster and RT suite aggregates are not paired on/off measurements.",
+    "Model-level benchmarks may use a different board than the offered retail product.",
+    "Retail prices are observations from public pages, not live checkout quotes. Availability and location need rechecking.",
+    "Prices exclude sales tax; unknown shipping is retained as null.",
+    "The sample is not a complete market or guaranteed market-lowest price.",
+    "Sources can change. Review observedAt and each offer’s crawl/freshness note.",
+    "Three benchmarked models have no eligible new offer verified in this bounded sample: RX9070, ArcB570, ArcB580. This is missing research coverage, not proof that the cards are unavailable everywhere.",
+    "All eligible prices are a retailer or manufacturer store main offer. No rebates, membership discounts, open-box, refurbished, MSRP, or search-snippet-only prices are used.",
+    "An Add to cart button is only a page observation, not a checkout inventory guarantee. The RTX5050 page includes a shipping date before access; dates and local stock are not reliable delivery promises.",
+    "Sample price differences reflect specific board models, sellers and stock at the observation; they do not isolate the price of extra VRAM or guarantee the lowest price of the GPU model."
+  ],
+  "excludedOffers": [
+    {
+      "id": "excluded-rx-9070",
+      "gpuId": "rx-9070",
+      "product": "ASRock Challenger Radeon RX 9070 16GB (RX9070 CL 16G/B)",
+      "retailer": "Best Buy",
+      "seller": "Best Buy",
+      "price": 699.99,
+      "shipping": null,
+      "condition": "New",
+      "availability": "Sold Out",
+      "url": "https://www.bestbuy.com/product/asrock-challenger-radeon-rx-9070-16gb-gddr6-pci-express-5-0-graphics-card/C34FQFQRK3",
+      "observedAt": "2026-12-03",
+      "eligible": false,
+      "reason": "Unavailable on direct product page; excluded from value and recommendation calculations."
+    },
+    {
+      "id": "excluded-arc-b570",
+      "gpuId": "arc-b570",
+      "product": "GUNNIR Intel Arc B570 Photon 10G OC",
+      "retailer": "Newegg",
+      "seller": "NUC PC Store",
+      "price": null,
+      "shipping": null,
+      "condition": "New",
+      "availability": "Out of stock",
+      "url": "https://www.newegg.com/p/3GM-0001-00024",
+      "observedAt": "2026-12-03",
+      "eligible": false,
+      "reason": "Direct product page out of stock. Older search listing price339 is not retained as current price."
+    },
+    {
+      "id": "excluded-arc-b580",
+      "gpuId": "arc-b580",
+      "product": "ASRock Challenger Arc B580 12GB (B580 CL 12GO)",
+      "retailer": "Newegg",
+      "seller": "Halfmoon Tech Store",
+      "price": 519.99,
+      "shipping": null,
+      "condition": "New",
+      "availability": "Out of stock / Auto Notify",
+      "url": "https://www.newegg.com/asrock-challenger-b580-cl-12go-arc-b580-12gb-graphics-card-double-fans/p/N82E16814930131",
+      "observedAt": "2026-12-03",
+      "eligible": false,
+      "reason": "Direct product page out of stock despite search result Add to cart."
+    }
+  ],
+  "coverage": {
+    "gpuModels": 15,
+    "fpsValues": 90,
+    "vramVerified": 15,
+    "eligibleOffers": 13,
+    "modelsWithEligibleOffers": 12,
+    "missingPriceModels": [
+      "rx-9070",
+      "arc-b570",
+      "arc-b580"
+    ]
+  }
+}
