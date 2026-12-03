@@ -10,7 +10,11 @@ The canonical Data app build passes its authored-content and runtime boundary ve
 
 All seven charts were rendered in the actual browser and visually inspected using the app's card-image export. The narrow layout, wrapped controls, source inspection, quote entry and reset, budget no-match state, RT no-match state, Intel-only missing-price state, and successful CSV download were checked. The $800 standard/1440p/60 scenario gives RX 9060 XT 8GB at $499.99 and the higher-performance within-budget alternative RX 9070 GRE at $749.99; switching to RT gives a $669.99 gap to the lowest priced qualifying option.
 
-The overview scatter was revised after inspection to make typical-budget prices readable, with a clearly labeled all-prices toggle. Off-plot higher prices remain in the candidate table and calculations. A desktop viewport was exercised through browser layout, but the host's screenshot surface cropped that full-page capture; a full desktop screenshot is not claimed. Individual chart captures and the mobile-width view were inspected.
+The overview scatter was revised after inspection to make typical-budget prices readable, with a clearly labeled all-prices toggle. Off-plot higher prices remain in the candidate table and calculations. At a 1440px desktop viewport, the wider overview chart was captured and visually inspected through the app's own card export. The host's screenshot surface cropped a full-page capture, so a full desktop screenshot is not claimed. All seven individual chart captures and the mobile-width view were inspected.
+
+## Published website check
+
+GitHub Pages deployment completed successfully. The public URL `https://asuka0626.github.io/gpu-fit/` returned HTTP 200 and loaded its complete JSON sidecar in the browser. The published $800 selection displayed RX 9070 GRE as the higher-performance alternative at $749.99 / 86.6 FPS. The quote tab displayed the $499.99 sampled RX 9060 XT 8GB price, and the evidence page displayed 12 models with quotes. The deployed snapshot has `buildStatus: complete`.
 
 ## Presentation review
 
