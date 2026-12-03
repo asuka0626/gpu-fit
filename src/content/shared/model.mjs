@@ -2,13 +2,13 @@ export const resolutions = ['1080p', '1440p', '4k'];
 export const defaults = {budget:900,target:60,resolution:1,suite:0,brand:0,compareA:8,compareB:9};
 export function readSettings(a={}) {
  const bounded=(k,lo,hi)=>Number.isFinite(a[k])?Math.min(hi,Math.max(lo,a[k])):defaults[k];
- return {budget:bounded('budget',100,10000),target:bounded('target',30,240),resolution:Math.round(bounded('resolution',0,2)),suite:Math.round(bounded('suite',0,1)),brand:Math.round(bounded('brand',0,3)),compareA:Math.round(bounded('compareA',0,99)),compareB:Math.round(bounded('compareB',0,99))};
+ return {budget:bounded('budget',0.01,100000),target:bounded('target',30,240),resolution:Math.round(bounded('resolution',0,2)),suite:Math.round(bounded('suite',0,1)),brand:[0,1,2].includes(a.brand)?a.brand:0,compareA:Math.round(bounded('compareA',0,99)),compareB:Math.round(bounded('compareB',0,99))};
 }
 export function eligibleOffers(offers) { return offers.filter(o=>o.eligible===true&&o.condition==='new'&&Number.isFinite(o.price)&&o.price>0); }
 export function evaluate(gpus,offers,assumptions={}) {
  const settings=readSettings(assumptions), resolution=resolutions[settings.resolution], suite=settings.suite?'rt':'raster';
  const live=eligibleOffers(offers);
- const rows=gpus.filter(g=>!settings.brand||g.brand===['All','NVIDIA','AMD','Intel'][settings.brand]).map(g=>{
+ const rows=gpus.filter(g=>['NVIDIA','AMD'].includes(g.brand)&&(!settings.brand||g.brand===['All','NVIDIA','AMD'][settings.brand])).map(g=>{
   const sampled=live.filter(o=>o.gpuId===g.id).sort((a,b)=>a.price-b.price);
   const custom=assumptions['price_'+g.id];
   const scenario=Number.isFinite(custom)&&custom>0&&custom<=100000;

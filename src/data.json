@@ -2,7 +2,7 @@
   "id": "dashboard:0d8077f2-0ca1-4747-afa1-ab0ae1563297",
   "surface": "dashboard",
   "title": "GPU Fit",
-  "generatedAt": "2026-12-03T16:52:56.421658+00:00",
+  "generatedAt": "2026-12-03T17:42:57.106648+00:00",
   "observedAt": "2026-12-03",
   "status": "reviewed",
   "buildStatus": "complete",
@@ -282,48 +282,6 @@
           "vramSource": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html",
           "vramVerified": true,
           "priceStatus": "verified_offer"
-        },
-        {
-          "id": "arc-b570",
-          "name": "Intel Arc B570",
-          "brand": "Intel",
-          "vram": 10,
-          "raster": {
-            "1080p": 63.5,
-            "1440p": 44.3,
-            "4k": 19.6
-          },
-          "rt": {
-            "1080p": 19.8,
-            "1440p": 13.1,
-            "4k": 3.3
-          },
-          "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
-          "benchmarkSourceId": "toms-hierarchy-2026",
-          "vramSource": "https://www.intel.com/content/www/us/en/products/sku/241676/intel-arc-b570-graphics/specifications.html",
-          "vramVerified": true,
-          "priceStatus": "no_eligible_offer_verified"
-        },
-        {
-          "id": "arc-b580",
-          "name": "Intel Arc B580",
-          "brand": "Intel",
-          "vram": 12,
-          "raster": {
-            "1080p": 71.5,
-            "1440p": 50.7,
-            "4k": 27.6
-          },
-          "rt": {
-            "1080p": 34.9,
-            "1440p": 23.1,
-            "4k": 3.8
-          },
-          "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
-          "benchmarkSourceId": "toms-hierarchy-2026",
-          "vramSource": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
-          "vramVerified": true,
-          "priceStatus": "no_eligible_offer_verified"
         }
       ],
       "source": {
@@ -674,7 +632,7 @@
           "Prices exclude sales tax; unknown shipping is retained as null.",
           "The sample is not a complete market or guaranteed market-lowest price.",
           "Sources can change. Review observedAt and each offer’s crawl/freshness note.",
-          "Three benchmarked models have no eligible new offer verified in this bounded sample: RX9070, ArcB570, ArcB580. This is missing research coverage, not proof that the cards are unavailable everywhere.",
+          "One benchmarked model has no eligible new offer verified in this bounded sample: RX9070. This is missing research coverage, not proof that the cards are unavailable everywhere.",
           "All eligible prices are a retailer or manufacturer store main offer. No rebates, membership discounts, open-box, refurbished, MSRP, or search-snippet-only prices are used.",
           "An Add to cart button is only a page observation, not a checkout inventory guarantee. The RTX5050 page includes a shipping date before access; dates and local stock are not reliable delivery promises.",
           "Sample price differences reflect specific board models, sellers and stock at the observation; they do not isolate the price of extra VRAM or guarantee the lowest price of the GPU model.",

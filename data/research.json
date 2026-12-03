@@ -276,48 +276,6 @@
       "vramSource": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html",
       "vramVerified": true,
       "priceStatus": "verified_offer"
-    },
-    {
-      "id": "arc-b570",
-      "name": "Intel Arc B570",
-      "brand": "Intel",
-      "vram": 10,
-      "raster": {
-        "1080p": 63.5,
-        "1440p": 44.3,
-        "4k": 19.6
-      },
-      "rt": {
-        "1080p": 19.8,
-        "1440p": 13.1,
-        "4k": 3.3
-      },
-      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
-      "benchmarkSourceId": "toms-hierarchy-2026",
-      "vramSource": "https://www.intel.com/content/www/us/en/products/sku/241676/intel-arc-b570-graphics/specifications.html",
-      "vramVerified": true,
-      "priceStatus": "no_eligible_offer_verified"
-    },
-    {
-      "id": "arc-b580",
-      "name": "Intel Arc B580",
-      "brand": "Intel",
-      "vram": 12,
-      "raster": {
-        "1080p": 71.5,
-        "1440p": 50.7,
-        "4k": 27.6
-      },
-      "rt": {
-        "1080p": 34.9,
-        "1440p": 23.1,
-        "4k": 3.8
-      },
-      "benchmarkSource": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
-      "benchmarkSourceId": "toms-hierarchy-2026",
-      "vramSource": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
-      "vramVerified": true,
-      "priceStatus": "no_eligible_offer_verified"
     }
   ],
   "offers": [
@@ -651,7 +609,7 @@
     "Prices exclude sales tax; unknown shipping is retained as null.",
     "The sample is not a complete market or guaranteed market-lowest price.",
     "Sources can change. Review observedAt and each offer’s crawl/freshness note.",
-    "Three benchmarked models have no eligible new offer verified in this bounded sample: RX9070, ArcB570, ArcB580. This is missing research coverage, not proof that the cards are unavailable everywhere.",
+    "One benchmarked model has no eligible new offer verified in this bounded sample: RX9070. This is missing research coverage, not proof that the cards are unavailable everywhere.",
     "All eligible prices are a retailer or manufacturer store main offer. No rebates, membership discounts, open-box, refurbished, MSRP, or search-snippet-only prices are used.",
     "An Add to cart button is only a page observation, not a checkout inventory guarantee. The RTX5050 page includes a shipping date before access; dates and local stock are not reliable delivery promises.",
     "Sample price differences reflect specific board models, sellers and stock at the observation; they do not isolate the price of extra VRAM or guarantee the lowest price of the GPU model."
@@ -671,48 +629,17 @@
       "observedAt": "2026-12-03",
       "eligible": false,
       "reason": "Unavailable on direct product page; excluded from value and recommendation calculations."
-    },
-    {
-      "id": "excluded-arc-b570",
-      "gpuId": "arc-b570",
-      "product": "GUNNIR Intel Arc B570 Photon 10G OC",
-      "retailer": "Newegg",
-      "seller": "NUC PC Store",
-      "price": null,
-      "shipping": null,
-      "condition": "New",
-      "availability": "Out of stock",
-      "url": "https://www.newegg.com/p/3GM-0001-00024",
-      "observedAt": "2026-12-03",
-      "eligible": false,
-      "reason": "Direct product page out of stock. Older search listing price339 is not retained as current price."
-    },
-    {
-      "id": "excluded-arc-b580",
-      "gpuId": "arc-b580",
-      "product": "ASRock Challenger Arc B580 12GB (B580 CL 12GO)",
-      "retailer": "Newegg",
-      "seller": "Halfmoon Tech Store",
-      "price": 519.99,
-      "shipping": null,
-      "condition": "New",
-      "availability": "Out of stock / Auto Notify",
-      "url": "https://www.newegg.com/asrock-challenger-b580-cl-12go-arc-b580-12gb-graphics-card-double-fans/p/N82E16814930131",
-      "observedAt": "2026-12-03",
-      "eligible": false,
-      "reason": "Direct product page out of stock despite search result Add to cart."
     }
   ],
   "coverage": {
-    "gpuModels": 15,
-    "fpsValues": 90,
-    "vramVerified": 15,
+    "gpuModels": 13,
+    "fpsValues": 78,
+    "vramVerified": 13,
     "eligibleOffers": 13,
     "modelsWithEligibleOffers": 12,
     "missingPriceModels": [
-      "rx-9070",
-      "arc-b570",
-      "arc-b580"
+      "rx-9070"
     ]
-  }
+  },
+  "scope": "NVIDIA and AMD desktop gaming GPUs; Intel excluded by project scope."
 }

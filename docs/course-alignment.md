@@ -32,13 +32,13 @@ Three resolutions are separate conditions, not a time series. The price-sensitiv
 
 1. [Tom's Hardware hierarchy and methodology](https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html): supports comparing cards at the intended resolution and separating native, upscaled and frame-generated performance. Limitation: one test system and game selection.
 2. [NVIDIA's RTX 5060/5060 Ti guide](https://www.nvidia.com/en-ph/geforce/news/ultimate-guide-to-5060/): supports considering the monitor and supporting hardware. Limitation: vendor guidance, not independent brand ranking.
-3. [Intel Arc desktop quick-start guidance](https://www.intel.com/content/www/us/en/support/articles/000091128/graphics/intel-arc-discrete-graphics-family.html): supports subsequent platform and Resizable BAR checks. Limitation: specific to Arc, not a reason to generalize its requirements to every GPU.
+3. [AMD Radeon RX 9060 XT specifications](https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt-8gb.html): supports memory and hardware checks for a shortlisted AMD model. Limitation: official model guidance does not replace checking the exact retail board or independent benchmarks.
 
 ## Available and missing evidence
 
-Available: 15 distinct GPU/memory variants, six FPS measurements each, manufacturer VRAM citations, 13 eligible observed offers for 12 models, seller, direct URL, observation date, purchase indication and source-specific caveats. Join on exact GPU variant; retain retail board identity separately. Derived: minimum sampled price, FPS per $100, threshold eligibility, and percent changes.
+Available: 13 distinct NVIDIA/AMD GPU/memory variants, six FPS measurements each, manufacturer VRAM citations, 13 eligible observed offers for 12 models, seller, direct URL, observation date, purchase indication and source-specific caveats. Join on exact GPU variant; retain retail board identity separately. Derived: minimum sampled price, FPS per $100, threshold eligibility, and percent changes.
 
-Missing: eligible prices for three models, complete market coverage, live destination-specific inventory, comparable historical prices, per-game and 1% low results in this dataset, matched RT-on/off tests, complete system cost and formally tested user needs. MSRP is not used to fill a missing price. No claim of brand-wide superiority, guaranteed 60 FPS in every game, or long-term future-proofing is supported.
+Missing: an eligible price for RX 9070, complete market coverage, live destination-specific inventory, comparable historical prices, per-game and 1% low results in this dataset, matched RT-on/off tests, complete system cost and formally tested user needs. MSRP is not used to fill a missing price. No claim of brand-wide superiority, guaranteed 60 FPS in every game, or long-term future-proofing is supported.
 
 ## Five-sentence decision story
 

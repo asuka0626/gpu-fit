@@ -4,11 +4,11 @@ Access / observation date: 2026-12-03. United States, USD.
 
 ## Coverage
 
-15 GPU variants, 90 FPS observations, official VRAM for all15; 13 eligible retail offers covering12 models. RX9070, ArcB570 andArcB580 have no eligible offer verified in this bounded search. Their missing prices must stay null and never be replaced with MSRP.
+13 NVIDIA/AMD GPU variants, 78 FPS observations, official VRAM for all13; 13 eligible retail offers covering12 models. RX9070 has no eligible offer verified in this bounded search. Their missing prices must stay null and never be replaced with MSRP.
 
 ## Benchmark method
 
-Source: [Tom’s Hardware GPU Benchmarks Hierarchy2026](https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html). The current same-page raster andRT tables were extracted by collect.py, selecting the named15 variants and the parenthesized FPS from each1080p/1440p/4K cell. These are native results without upscaling/frame generation. The2026 testbed uses Ryzen7 9800X3D. Raster summary is a geometricmean across11 games; RT is a different game suite.
+Source: [Tom’s Hardware GPU Benchmarks Hierarchy2026](https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html). The current same-page raster andRT tables were extracted by collect.py, selecting the named13 variants and the parenthesized FPS from each1080p/1440p/4K cell. These are native results without upscaling/frame generation. The2026 testbed uses Ryzen7 9800X3D. Raster summary is a geometricmean across11 games; RT is a different game suite.
 
 Important: the source column labels sayUltra, while its methodology explains a mixture ofHigh andUltra per game. UI should say source presets(High/Ultra), not all games at a singleUltra setting. Do not calculate RT-on/off penalty by dividing the two different suites. Model benchmarks may use factory-overclocked boards different from the retail SKU. Individual game charts lower in the article have different update dates and were not mixed into these aggregates.
 
@@ -37,8 +37,6 @@ The RTX5050 BestBuy page displays a comma-decimal mainprice; its financing princ
 ## Excluded evidence and missingness
 
 - [ASRock Challenger Radeon RX 9070 16GB (RX9070 CL 16G/B)](https://www.bestbuy.com/product/asrock-challenger-radeon-rx-9070-16gb-gddr6-pci-express-5-0-graphics-card/C34FQFQRK3): Sold Out. Unavailable on direct product page; excluded from value and recommendation calculations.
-- [GUNNIR Intel Arc B570 Photon 10G OC](https://www.newegg.com/p/3GM-0001-00024): Out of stock. Direct product page out of stock. Older search listing price339 is not retained as current price.
-- [ASRock Challenger Arc B580 12GB (B580 CL 12GO)](https://www.newegg.com/asrock-challenger-b580-cl-12go-arc-b580-12gb-graphics-card-double-fans/p/N82E16814930131): Out of stock / Auto Notify. Direct product page out of stock despite search result Add to cart.
 
 Additional rejected observations: GigabyteRTX5050 BestBuy399.99 unavailable; PNY5060Ti8 BestBuy499.99 unavailable; MSI5060Ti16 BestBuy839.99 soldout; Gigabyte5060Ti16 EagleMAX Newegg809.99 soldout; GigabyteRX9070 BestBuy953.99 soldout. These cheaper numbers did not enter recommendations. Some search results were indexed months earlier and disagreed with the direct page. Overseas nonmanufacturer marketplaces were not used to fill holes.
 
@@ -57,11 +55,11 @@ Additional rejected observations: GigabyteRTX5050 BestBuy399.99 unavailable; PNY
 - RX 9070 GRE: 12GB — [official specification](https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070-gre.html).
 - RX 9070: 16GB — [official specification](https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html).
 - RX 9070 XT: 16GB — [official specification](https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html).
-- Intel Arc B570: 10GB — [official specification](https://www.intel.com/content/www/us/en/products/sku/241676/intel-arc-b570-graphics/specifications.html).
-- Intel Arc B580: 12GB — [official specification](https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html).
 
 NVIDIA capacity row: Standard Memory Config in the50-series comparisontable. AMD: Max Memory Size on individual productpages. Intel: Memory in individual product specificationpages.
 
 ## Reproduction and interpretation
 
 Run collect.py only to reconstruct benchmark values from the locally downloaded hierarchy.html; save_offers.py rebuilds inspected offers; finalize.py adds the official specification links, coverage, rejectionlog and evidence. Do not publish hierarchy.html: it is an unmodified copyright page kept only as a local extraction input. Publish the selected numerical data, attribution, URLs and this evidence file. Prices are intentionally a fixed observation snapshot, not a live price service. Recommendation formulas should select the lowest eligible observedoffer per GPU within thissample and label it accordingly. Itemprice excludes sales tax and shipping. A missing shippingvalue is not zero. FPS thresholds concern suite aggregates, not every individualgame or1%lows.
+
+Scope revision: Intel GPU models were removed at the project owner’s request. Original collection history remains in Git; the current dataset and dashboard cover NVIDIA and AMD only. No new price observations are implied by this scope revision.

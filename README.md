@@ -7,12 +7,12 @@ A decision tool for US shoppers choosing the graphics card for a new gaming PC. 
 ## What is included
 
 - Seven interactive analytical views across three decision steps, plus a data and limitations page.
-- Fifteen GPU variants, 90 native-rendering performance values and 13 sampled offers covering 12 models, observed December 3, 2026.
+- Thirteen NVIDIA/AMD GPU variants, 78 native-rendering performance values and 13 sampled offers covering 12 models, observed December 3, 2026.
 - Transparent eligibility and lowest-cost rules, cross-card comparison, user-entered price scenarios and CSV export.
 - A 12-slide presentation with bilingual speaker notes; see [the presentation guide](presentation/script.zh-en.md).
 - [Course alignment and demo scenario](docs/course-alignment.md), [data collection evidence](data/evidence.md), and [validation record](docs/validation.md).
 
-This is a bounded educational dataset, not a comprehensive live shopping service. RX 9070, Arc B570 and Arc B580 have no eligible sampled quote. Missing prices are not zero and are never substituted with MSRP. User quotes are labeled scenarios. The aggregate FPS is not a guarantee for every game or PC.
+This is a bounded educational dataset, not a comprehensive live shopping service. RX 9070 has no eligible sampled quote. Missing prices are not zero and are never substituted with MSRP. User quotes are labeled scenarios. The aggregate FPS is not a guarantee for every game or PC.
 
 ## Demo
 

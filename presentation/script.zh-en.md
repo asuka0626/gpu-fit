@@ -66,18 +66,18 @@ We order the questions around an action. First define the goal, then establish w
 
 https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html
 https://www.nvidia.com/en-ph/geforce/news/ultimate-guide-to-5060/
-https://www.intel.com/content/www/us/en/support/articles/000091128/graphics/intel-arc-discrete-graphics-family.html
+https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt-8gb.html
 
 ## 5. Join tested GPU models to observed product offers
 
 **English**
 
-Our performance dataset contains fifteen GPU models and six measurements per model. The prices come from thirteen direct product listings covering twelve models. We join by GPU identity, keeping memory variants separate. RX 9070, B570 and B580 have no qualifying price in this snapshot. That does not mean they are unavailable everywhere.
+Our performance dataset contains thirteen GPU models and six measurements per model. The prices come from thirteen direct product listings covering twelve models. We join by GPU identity, keeping memory variants separate. RX 9070 has no qualifying price in this snapshot. That does not mean they are unavailable everywhere.
 
 
 **中文**
 
-性能数据包含15个型号，每个型号6项成绩。我们核验了13条具体商品报价，覆盖12个型号。连接数据时使用GPU型号，并把不同显存版本分开。RX9070、B570、B580在这个样本中没有合格报价，但不代表全市场都买不到。
+性能数据包含13个型号，每个型号6项成绩。我们核验了13条具体商品报价，覆盖12个型号。连接数据时使用GPU型号，并把不同显存版本分开。RX9070在这个样本中没有合格报价，但不代表全市场都买不到。
 
 
 ### Sources
@@ -209,5 +209,5 @@ These sources support different parts of the workflow. Benchmark results do not 
 
 https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html
 https://www.nvidia.com/en-ph/geforce/news/ultimate-guide-to-5060/
-https://www.intel.com/content/www/us/en/support/articles/000091128/graphics/intel-arc-discrete-graphics-family.html
+https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt-8gb.html
 https://github.com/asuka0626/gpu-fit/blob/main/data/evidence.md

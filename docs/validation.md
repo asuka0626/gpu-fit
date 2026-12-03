@@ -2,7 +2,9 @@
 
 ## Calculation and data checks
 
-Eight automated tests pass (`node --test tools/model.test.mjs`). They cover exact threshold handling (59.8 < 60), the $800 RT no-match scenario and next feasible price, explicit missing prices and Intel-only empty results, scenario quotes without source mutation, offer eligibility and minimum selection, unreachable targets, CSV escaping, and 90 finite nonnegative measurements with exact offer/model joins.
+Nine automated tests pass (`node --test tools/model.test.mjs`). They cover exact threshold handling (59.8 < 60), the $800 RT no-match scenario and next feasible price, explicit missing prices, migration of retired Intel filters to supported brands, scenario quotes without source mutation, offer eligibility and minimum selection, unreachable targets, CSV escaping, and 78 finite nonnegative measurements with exact offer/model joins. Decimal budgets retain their entered values without snapping to a step.
+
+The revised inputs were checked by clearing the field and typing `549.99` one character at a time, then pressing Enter. The quote field accepted `459.95`, updated the scenario and restored the sampled price. Actual mouse movement over a point displayed its full GPU name, item price and FPS. The optional name list displayed the plotted candidates, and the brand menu and candidate table contained no Intel option. Current scope: 13 NVIDIA/AMD models, 12 priced models, 13 observed offers.
 
 The canonical Data app build passes its authored-content and runtime boundary verification. No shared runtime files were modified.
 
